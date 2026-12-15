@@ -1,0 +1,313 @@
+{
+  "version": 1,
+  "kind": "snapshot-run",
+  "generatedAt": "2026-12-15T22:57:09.722Z",
+  "run": {
+    "id": "20261215-225709",
+    "label": null,
+    "title": "Current UI Snapshot",
+    "description": "Current UI snapshot for 1 stage(s) and 10 selected screen(s).",
+    "selectionMode": "direct",
+    "baseUrl": "http://127.0.0.1:8000"
+  },
+  "scope": null,
+  "selection": [
+    {
+      "stageId": "primary-flow",
+      "stageTitle": "Primary Flow",
+      "screenIds": [
+        "dashboard",
+        "vocabulary",
+        "add",
+        "quiz",
+        "session",
+        "results",
+        "review",
+        "progress",
+        "settings",
+        "dark"
+      ],
+      "screenLabels": [
+        "Dashboard",
+        "Vocabulary",
+        "Add",
+        "Quiz",
+        "Session",
+        "Results",
+        "Review",
+        "Progress",
+        "Settings",
+        "Dark"
+      ],
+      "viewportIds": [
+        "mobile-390",
+        "desktop-1440"
+      ]
+    }
+  ],
+  "artifacts": {
+    "notes": "ui-evidence/screenshots/snapshots/20261215-225709/notes.en.md",
+    "report": "ui-evidence/screenshots/snapshots/20261215-225709/report.en.md",
+    "manifest": "ui-evidence/screenshots/snapshots/20261215-225709/manifest.json",
+    "review": "ui-evidence/screenshots/snapshots/20261215-225709/review/index.html",
+    "current": [
+      "ui-evidence/screenshots/snapshots/20261215-225709/captures/primary-flow/dashboard__default__mobile-390__current.png",
+      "ui-evidence/screenshots/snapshots/20261215-225709/captures/primary-flow/vocabulary__default__mobile-390__current.png",
+      "ui-evidence/screenshots/snapshots/20261215-225709/captures/primary-flow/add__default__mobile-390__current.png",
+      "ui-evidence/screenshots/snapshots/20261215-225709/captures/primary-flow/quiz__default__mobile-390__current.png",
+      "ui-evidence/screenshots/snapshots/20261215-225709/captures/primary-flow/session__default__mobile-390__current.png",
+      "ui-evidence/screenshots/snapshots/20261215-225709/captures/primary-flow/results__default__mobile-390__current.png",
+      "ui-evidence/screenshots/snapshots/20261215-225709/captures/primary-flow/review__default__mobile-390__current.png",
+      "ui-evidence/screenshots/snapshots/20261215-225709/captures/primary-flow/progress__default__mobile-390__current.png",
+      "ui-evidence/screenshots/snapshots/20261215-225709/captures/primary-flow/settings__default__mobile-390__current.png",
+      "ui-evidence/screenshots/snapshots/20261215-225709/captures/primary-flow/dark__default__mobile-390__current.png",
+      "ui-evidence/screenshots/snapshots/20261215-225709/captures/primary-flow/dashboard__default__desktop-1440__current.png",
+      "ui-evidence/screenshots/snapshots/20261215-225709/captures/primary-flow/vocabulary__default__desktop-1440__current.png",
+      "ui-evidence/screenshots/snapshots/20261215-225709/captures/primary-flow/add__default__desktop-1440__current.png",
+      "ui-evidence/screenshots/snapshots/20261215-225709/captures/primary-flow/quiz__default__desktop-1440__current.png",
+      "ui-evidence/screenshots/snapshots/20261215-225709/captures/primary-flow/session__default__desktop-1440__current.png",
+      "ui-evidence/screenshots/snapshots/20261215-225709/captures/primary-flow/results__default__desktop-1440__current.png",
+      "ui-evidence/screenshots/snapshots/20261215-225709/captures/primary-flow/review__default__desktop-1440__current.png",
+      "ui-evidence/screenshots/snapshots/20261215-225709/captures/primary-flow/progress__default__desktop-1440__current.png",
+      "ui-evidence/screenshots/snapshots/20261215-225709/captures/primary-flow/settings__default__desktop-1440__current.png",
+      "ui-evidence/screenshots/snapshots/20261215-225709/captures/primary-flow/dark__default__desktop-1440__current.png"
+    ],
+    "overviews": [
+      "ui-evidence/screenshots/snapshots/20261215-225709/overview/primary-flow__mobile-390__snapshot-overview.png",
+      "ui-evidence/screenshots/snapshots/20261215-225709/overview/primary-flow__desktop-1440__snapshot-overview.png"
+    ]
+  },
+  "bundle": {
+    "selfContained": true,
+    "origin": "snapshot-run"
+  },
+  "failures": [],
+  "captures": [
+    {
+      "stageId": "primary-flow",
+      "stageTitle": "Primary Flow",
+      "screenId": "dashboard",
+      "fileId": "dashboard",
+      "label": "Dashboard",
+      "locale": "default",
+      "viewportId": "mobile-390",
+      "current": "ui-evidence/screenshots/snapshots/20261215-225709/captures/primary-flow/dashboard__default__mobile-390__current.png"
+    },
+    {
+      "stageId": "primary-flow",
+      "stageTitle": "Primary Flow",
+      "screenId": "vocabulary",
+      "fileId": "vocabulary",
+      "label": "Vocabulary",
+      "locale": "default",
+      "viewportId": "mobile-390",
+      "current": "ui-evidence/screenshots/snapshots/20261215-225709/captures/primary-flow/vocabulary__default__mobile-390__current.png"
+    },
+    {
+      "stageId": "primary-flow",
+      "stageTitle": "Primary Flow",
+      "screenId": "add",
+      "fileId": "add",
+      "label": "Add",
+      "locale": "default",
+      "viewportId": "mobile-390",
+      "current": "ui-evidence/screenshots/snapshots/20261215-225709/captures/primary-flow/add__default__mobile-390__current.png"
+    },
+    {
+      "stageId": "primary-flow",
+      "stageTitle": "Primary Flow",
+      "screenId": "quiz",
+      "fileId": "quiz",
+      "label": "Quiz",
+      "locale": "default",
+      "viewportId": "mobile-390",
+      "current": "ui-evidence/screenshots/snapshots/20261215-225709/captures/primary-flow/quiz__default__mobile-390__current.png"
+    },
+    {
+      "stageId": "primary-flow",
+      "stageTitle": "Primary Flow",
+      "screenId": "session",
+      "fileId": "session",
+      "label": "Session",
+      "locale": "default",
+      "viewportId": "mobile-390",
+      "current": "ui-evidence/screenshots/snapshots/20261215-225709/captures/primary-flow/session__default__mobile-390__current.png"
+    },
+    {
+      "stageId": "primary-flow",
+      "stageTitle": "Primary Flow",
+      "screenId": "results",
+      "fileId": "results",
+      "label": "Results",
+      "locale": "default",
+      "viewportId": "mobile-390",
+      "current": "ui-evidence/screenshots/snapshots/20261215-225709/captures/primary-flow/results__default__mobile-390__current.png"
+    },
+    {
+      "stageId": "primary-flow",
+      "stageTitle": "Primary Flow",
+      "screenId": "review",
+      "fileId": "review",
+      "label": "Review",
+      "locale": "default",
+      "viewportId": "mobile-390",
+      "current": "ui-evidence/screenshots/snapshots/20261215-225709/captures/primary-flow/review__default__mobile-390__current.png"
+    },
+    {
+      "stageId": "primary-flow",
+      "stageTitle": "Primary Flow",
+      "screenId": "progress",
+      "fileId": "progress",
+      "label": "Progress",
+      "locale": "default",
+      "viewportId": "mobile-390",
+      "current": "ui-evidence/screenshots/snapshots/20261215-225709/captures/primary-flow/progress__default__mobile-390__current.png"
+    },
+    {
+      "stageId": "primary-flow",
+      "stageTitle": "Primary Flow",
+      "screenId": "settings",
+      "fileId": "settings",
+      "label": "Settings",
+      "locale": "default",
+      "viewportId": "mobile-390",
+      "current": "ui-evidence/screenshots/snapshots/20261215-225709/captures/primary-flow/settings__default__mobile-390__current.png"
+    },
+    {
+      "stageId": "primary-flow",
+      "stageTitle": "Primary Flow",
+      "screenId": "dark",
+      "fileId": "dark",
+      "label": "Dark",
+      "locale": "default",
+      "viewportId": "mobile-390",
+      "current": "ui-evidence/screenshots/snapshots/20261215-225709/captures/primary-flow/dark__default__mobile-390__current.png"
+    },
+    {
+      "stageId": "primary-flow",
+      "stageTitle": "Primary Flow",
+      "screenId": "dashboard",
+      "fileId": "dashboard",
+      "label": "Dashboard",
+      "locale": "default",
+      "viewportId": "desktop-1440",
+      "current": "ui-evidence/screenshots/snapshots/20261215-225709/captures/primary-flow/dashboard__default__desktop-1440__current.png"
+    },
+    {
+      "stageId": "primary-flow",
+      "stageTitle": "Primary Flow",
+      "screenId": "vocabulary",
+      "fileId": "vocabulary",
+      "label": "Vocabulary",
+      "locale": "default",
+      "viewportId": "desktop-1440",
+      "current": "ui-evidence/screenshots/snapshots/20261215-225709/captures/primary-flow/vocabulary__default__desktop-1440__current.png"
+    },
+    {
+      "stageId": "primary-flow",
+      "stageTitle": "Primary Flow",
+      "screenId": "add",
+      "fileId": "add",
+      "label": "Add",
+      "locale": "default",
+      "viewportId": "desktop-1440",
+      "current": "ui-evidence/screenshots/snapshots/20261215-225709/captures/primary-flow/add__default__desktop-1440__current.png"
+    },
+    {
+      "stageId": "primary-flow",
+      "stageTitle": "Primary Flow",
+      "screenId": "quiz",
+      "fileId": "quiz",
+      "label": "Quiz",
+      "locale": "default",
+      "viewportId": "desktop-1440",
+      "current": "ui-evidence/screenshots/snapshots/20261215-225709/captures/primary-flow/quiz__default__desktop-1440__current.png"
+    },
+    {
+      "stageId": "primary-flow",
+      "stageTitle": "Primary Flow",
+      "screenId": "session",
+      "fileId": "session",
+      "label": "Session",
+      "locale": "default",
+      "viewportId": "desktop-1440",
+      "current": "ui-evidence/screenshots/snapshots/20261215-225709/captures/primary-flow/session__default__desktop-1440__current.png"
+    },
+    {
+      "stageId": "primary-flow",
+      "stageTitle": "Primary Flow",
+      "screenId": "results",
+      "fileId": "results",
+      "label": "Results",
+      "locale": "default",
+      "viewportId": "desktop-1440",
+      "current": "ui-evidence/screenshots/snapshots/20261215-225709/captures/primary-flow/results__default__desktop-1440__current.png"
+    },
+    {
+      "stageId": "primary-flow",
+      "stageTitle": "Primary Flow",
+      "screenId": "review",
+      "fileId": "review",
+      "label": "Review",
+      "locale": "default",
+      "viewportId": "desktop-1440",
+      "current": "ui-evidence/screenshots/snapshots/20261215-225709/captures/primary-flow/review__default__desktop-1440__current.png"
+    },
+    {
+      "stageId": "primary-flow",
+      "stageTitle": "Primary Flow",
+      "screenId": "progress",
+      "fileId": "progress",
+      "label": "Progress",
+      "locale": "default",
+      "viewportId": "desktop-1440",
+      "current": "ui-evidence/screenshots/snapshots/20261215-225709/captures/primary-flow/progress__default__desktop-1440__current.png"
+    },
+    {
+      "stageId": "primary-flow",
+      "stageTitle": "Primary Flow",
+      "screenId": "settings",
+      "fileId": "settings",
+      "label": "Settings",
+      "locale": "default",
+      "viewportId": "desktop-1440",
+      "current": "ui-evidence/screenshots/snapshots/20261215-225709/captures/primary-flow/settings__default__desktop-1440__current.png"
+    },
+    {
+      "stageId": "primary-flow",
+      "stageTitle": "Primary Flow",
+      "screenId": "dark",
+      "fileId": "dark",
+      "label": "Dark",
+      "locale": "default",
+      "viewportId": "desktop-1440",
+      "current": "ui-evidence/screenshots/snapshots/20261215-225709/captures/primary-flow/dark__default__desktop-1440__current.png"
+    }
+  ],
+  "overviewEntries": [
+    {
+      "stageId": "primary-flow",
+      "stageTitle": "Primary Flow",
+      "viewportId": "mobile-390",
+      "path": "ui-evidence/screenshots/snapshots/20261215-225709/overview/primary-flow__mobile-390__snapshot-overview.png"
+    },
+    {
+      "stageId": "primary-flow",
+      "stageTitle": "Primary Flow",
+      "viewportId": "desktop-1440",
+      "path": "ui-evidence/screenshots/snapshots/20261215-225709/overview/primary-flow__desktop-1440__snapshot-overview.png"
+    }
+  ],
+  "commands": {
+    "rerun": "ui-evidence snapshot --config ui-evidence/config.yaml --stage primary-flow",
+    "rebuild": "ui-evidence snapshot --config ui-evidence/config.yaml --stage primary-flow"
+  },
+  "counts": {
+    "stages": 1,
+    "screens": 10,
+    "expectedCaptures": 20,
+    "captures": 20,
+    "overviews": 2,
+    "failedCaptures": 0
+  }
+}

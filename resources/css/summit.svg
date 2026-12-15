@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 285">
+<circle cx="282" cy="66" r="32" fill="#ffcf50"/>
+<path fill="#fff" d="M141 89q0-9 11-9 8-21 24-6 15-4 18 15zm154 23q2-8 12-8 13-22 28-3 12-2 15 11zM97 151q0-8 9-8 10-19 23-2 12 0 12 10z"/>
+<path stroke="#6d9ee9" stroke-width="2" stroke-linecap="round" fill="none" d="M196 47q6-1 9 4 3-6 9-6m-44 73q5 0 8 4 3-6 9-6m121 20q5 0 8 4 3-6 9-6"/>
+<path stroke="#214e9e" stroke-width="3" d="M242 106V38"/>
+<path fill="#2764e7" d="M243 38c15-11 27 7 43-1v22c-16 9-27-9-43 1z"/>
+<path fill="#c9dfff" d="m0 285 73-69 30 4 55-56 36 26 79-36 28 24 59-63v170"/>
+<path fill="#a7cbff" d="m35 285 101-82 30 7 76-111 44 68 22 10 52-22v130"/>
+<path fill="#70a7fa" d="m242 99-12 65-36 55-14 66h180v-68l-40-9-34-41z"/>
+<path fill="#fff" d="m242 99-45 65 28-14 9 12 9-21 11 12 5-7 20 10z"/>
+<path fill="#548fed" d="m56 285 91-30 46-33 44-11 36-26 20 7 67-28v121"/>
+<path fill="#3577df" d="m155 285 102-37 48-37 55 11v63"/>
+<path fill="#215acc" d="m200 285 80-15 80-36v51"/>
+<path fill="#fafcff" d="M253 170c-26 22 28 16 6 33-10 8-104 27-64 36 98 23-39 31-66 46H70c26-18 203-25 119-42-53-11 53-31 66-42 16-12-28-12-2-31"/>
+<g fill="#255fbf"><path id="tree" d="M315 256v-13h-12l7-12h-5l7-12h-4l9-18 9 18h-4l7 12h-5l7 12h-12v13z"/><use href="#tree" transform="translate(94 49) scale(.76)"/><use href="#tree" transform="translate(142 60) scale(.63)"/></g>
+</svg>

@@ -1,0 +1,166 @@
+# ui-evidence:provenance {"generatedBy":"ui-evidence install","source":"discoverProject.suggestedConfig","packageVersion":"0.1.0","sourceDigest":"72f6dcad065fde1b9c0a73959295c223f59f3650faa67eded7f3a0ec00a0c2d3","lastSyncedAt":"2026-12-15T13:26:56.776Z"}
+version: 1
+project:
+  name: My English
+  rootDir: ..
+artifacts:
+  rootDir: ui-evidence\screenshots
+  notesLanguage: en
+  reportLanguage: en
+  overviewViewport: mobile-390
+capture:
+  baseUrl: http://127.0.0.1:8000
+  browser:
+    headless: true
+    freezeAnimations: true
+    waitForFonts: true
+    waitForNetworkIdleMs: 250
+  viewports:
+    - id: mobile-390
+      device: iPhone 13
+      viewport:
+        width: 390
+        height: 844
+      locale: en-US
+      timezoneId: UTC
+    - id: desktop-1440
+      viewport:
+        width: 1440
+        height: 1024
+      locale: en-US
+      timezoneId: UTC
+servers:
+  after:
+    baseUrl: http://127.0.0.1:8000
+    command: php artisan serve --no-reload
+report:
+  language: en
+  checklist:
+    - layout
+    - spacing
+    - alignment
+    - copy regression
+stages:
+  - id: primary-flow
+    title: Primary Flow
+    description: Stable UI surface for before/after review.
+    defaultViewports:
+      - mobile-390
+      - desktop-1440
+    screens:
+      - id: dashboard
+        fileId: dashboard
+        label: Dashboard
+        path: "/#Dashboard"
+        screenshot:
+          fullPage: false
+        waitFor:
+          testId: Dashboard
+        hooks:
+          prepare: ./ui-evidence/hooks/study.mjs#default
+      - id: vocabulary
+        fileId: vocabulary
+        label: Vocabulary
+        path: "/#Vocabulary"
+        screenshot:
+          fullPage: false
+        waitFor:
+          testId: Vocabulary
+        hooks:
+          prepare: ./ui-evidence/hooks/study.mjs#default
+      - id: add
+        fileId: add
+        label: Add
+        path: "/#Vocabulary"
+        screenshot:
+          fullPage: false
+        waitFor:
+          testId: Vocabulary
+        hooks:
+          prepare: ./ui-evidence/hooks/study.mjs#default
+      - id: quiz
+        fileId: quiz
+        label: Quiz
+        path: "/#Quiz"
+        screenshot:
+          fullPage: false
+        waitFor:
+          testId: Quiz
+        hooks:
+          prepare: ./ui-evidence/hooks/study.mjs#default
+      - id: session
+        fileId: session
+        label: Session
+        path: "/#Quiz"
+        screenshot:
+          fullPage: false
+        waitFor:
+          testId: Quiz
+        hooks:
+          prepare: ./ui-evidence/hooks/study.mjs#default
+      - id: results
+        fileId: results
+        label: Results
+        path: "/#Quiz"
+        screenshot:
+          fullPage: false
+        waitFor:
+          testId: Quiz
+        hooks:
+          prepare: ./ui-evidence/hooks/study.mjs#default
+      - id: review
+        fileId: review
+        label: Review
+        path: "/#Review"
+        screenshot:
+          fullPage: false
+        waitFor:
+          testId: Review
+        hooks:
+          prepare: ./ui-evidence/hooks/study.mjs#default
+      - id: progress
+        fileId: progress
+        label: Progress
+        path: "/#Progress"
+        screenshot:
+          fullPage: false
+        waitFor:
+          testId: Progress
+        hooks:
+          prepare: ./ui-evidence/hooks/study.mjs#default
+      - id: settings
+        fileId: settings
+        label: Settings
+        path: "/#Settings"
+        screenshot:
+          fullPage: false
+        waitFor:
+          testId: Settings
+        hooks:
+          prepare: ./ui-evidence/hooks/study.mjs#default
+      - id: dark
+        fileId: dark
+        label: Dark
+        path: "/#Dashboard"
+        screenshot:
+          fullPage: false
+        waitFor:
+          testId: Dashboard
+        hooks:
+          prepare: ./ui-evidence/hooks/study.mjs#default
+baseline:
+  git:
+    ref: main
+    worktreeDir: ui-evidence\tmp\baseline\main
+    installCommand: npm ci
+    server:
+      command: php artisan serve --no-reload
+      baseUrl: http://127.0.0.1:8000
+      readyUrl: http://127.0.0.1:8000
+      timeoutMs: 90000
+runtime:
+  stateDir: ui-evidence\state
+  tempDir: ui-evidence\tmp
+
+
+
